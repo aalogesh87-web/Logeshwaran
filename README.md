@@ -590,4 +590,307 @@ body::before{
   </div>
 </div>
 
-<!-- FI
+<!-- FIXED BACKDROP -->
+<div class="backdrop"><div class="grain"></div></div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- TIMECODE HUD -->
+<div class="hud"><span class="rec"></span><span>REC</span><span class="tc" id="hudTime">00:00:00:00</span></div>
+
+<!-- LEFT NAV -->
+<nav class="nav" id="siteNav">
+  <span class="nav-logo">LOGESH / 01</span>
+  <a href="#home" class="nav-link is-active" data-target="home" data-label="Home"></a>
+  <span class="nav-line"></span>
+  <a href="#about" class="nav-link" data-target="about" data-label="About"></a>
+  <span class="nav-line"></span>
+  <a href="#projects" class="nav-link" data-target="projects" data-label="Projects"></a>
+  <span class="nav-line"></span>
+  <a href="#contact" class="nav-link" data-target="contact" data-label="Contact"></a>
+</nav>
+
+<!-- FRAME -->
+<div class="frame" id="frame">
+  <div class="content">
+
+    <!-- HOME -->
+    <section class="section home" id="home">
+      <span class="kanji is-red" style="top:8%; left:4%;" data-speed="0.06">夢</span>
+      <span class="kanji" style="top:30%; right:6%;" data-speed="0.1">映画</span>
+      <span class="kanji is-red" style="bottom:6%; left:46%;" data-speed="0.04">物語</span>
+
+      <div class="section-inner">
+        <div class="home-frame-no reveal">FRAME <span>001</span> — TAMIL NADU, INDIA</div>
+        <h1 class="hero-title reveal reveal-delay-1">I'M<br><span class="accent">LOGESH</span></h1>
+
+        <div class="hero-bottom">
+          <div class="reveal reveal-delay-2">
+            <p class="hero-sub">Aspiring Film Director</p>
+            <p class="hero-desc">Cyber Security Student | Technology & Coding Enthusiast | Learning Programming & Cybersecurity</p>
+          </div>
+          <div class="hero-cta reveal reveal-delay-3">
+            <a href="#projects" class="btn btn-solid" data-hover>View Work</a>
+            <a href="#contact" class="btn btn-ghost" data-hover> Contact us</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue"><span class="line"></span>CLG:RD NATIONAL COLLEGE OF A/S <BR>ADDRESS:SURAMPATTI VALASU,ERODE</div>
+    </section>SCIENCE
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <span class="kanji" style="top:10%; right:4%;" data-speed="0.08">感情</span>
+      <div class="section-inner">
+        <p class="eyebrow reveal">About / 17 Years Old</p>
+        <h2 class="sec-title reveal">Behind<br>The Lens</h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal reveal-delay-1">
+            <p>I am <strong>Logeshwaran</strong>, a 17-year-old aspiring film director from studying in Rd National College of Arts & Science in Erode. I'm passionate about storytelling, screenplay writing, filmmaking, and creating emotional experiences through cinema.</p>
+            <p>Inspired by director <strong>Lokesh Kanagaraj</strong>, I dream of directing films that connect deeply with audiences — stories that linger long after the credits roll.</p>
+            <p>Alongside filmmaking, I'm learning technology and building creative digital projects — because every great story today needs a great way to be told.</p>
+            <p>🏅 Honored to receive the "Most Promising Developer" Award from RD National College of Arts & Science. I sincerely thank our Chairman, Mr. Rahul sir and the entire institution for their support, encouragement, and belief in young innovators. This recognition inspires me to continue learning, building, and growing as a developer while striving for greater achievements in the future. 🚀✨</p>
+            <div class="about-quote">
+              "Cinema isn't made of frames. It's made of feeling."
+              <span>— a belief I'm building my work around</span>
+            </div>
+          </div>
+
+          <div class="reveal reveal-delay-2">
+            <p class="skills-label">Interested Skills / 08</p>
+            <div class="skills">
+              <div class="skill-row"><span class="no">01</span><span class="name">Story Writing</span></div>
+              <div class="skill-row"><span class="no">02</span><span class="name">Screenplay Writing</span></div>
+              <div class="skill-row"><span class="no">03</span><span class="name">Film Direction</span></div>
+              <div class="skill-row"><span class="no">04</span><span class="name">Short Film Creater</span></div>
+              <div class="skill-row"><span class="no">05</span><span class="name">Creative Thinking</span></div>
+              <div class="skill-row"><span class="no">06</span><span class="name">Video Editing</span></div>
+              <div class="skill-row"><span class="no">07</span><span class="name">Learning of macOS</span></div>
+              <div class="skill-row"><span class="no">08</span><span class="name">Basic Web Development</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+      
+   <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <span class="kanji is-red" style="bottom:8%; right:5%;" data-speed="0.07">創造</span>
+      <div class="section-inner">
+        <p class="eyebrow reveal">Selected Work / 03</p>
+        <h2 class="sec-title reveal">Projects</h2>
+        
+
+       <div class="projects-list">
+
+          <div class="project-card reveal" data-hover>
+            <span class="project-no">01</span>
+            <div class="project-main">
+              <h3>Thanimaiyil Thelivu</h3>
+              <p>A short film about friendship, loneliness, misunderstanding, realization, and emotional connection.</p>
+            </div>
+            <span class="project-status">In Development</span>
+            <svg class="project-icon" style="display:none;" viewBox="0 0 48 48"></svg>
+          </div>
+
+          <div class="project-card reveal reveal-delay-1" data-hover>
+            <span class="project-no">02</span>
+            <div class="project-main">
+              <h3>Director Journey</h3>
+              <p>A personal creative project documenting my path toward becoming a film director.</p>
+            </div>
+            <span class="project-status is-quiet">Ongoing</span>
+          </div>
+
+          <div class="project-card reveal reveal-delay-2" data-hover>
+            <span class="project-no">03</span>
+            <div class="project-main">
+              <h3>Portfolio Website</h3>
+              <p>A futuristic personal portfolio showcasing my journey, projects, and creative vision.</p>
+            </div>
+            <span class="project-status is-quiet">Live</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <span class="kanji" style="top:12%; left:5%;" data-speed="0.05">未来</span>
+      <div class="section-inner">
+        <p class="eyebrow reveal">Contact Us</p>
+        <h2 class="sec-title reveal">Let's Create<br>Something Real</h2>
+        <p class="contact-lead reveal reveal-delay-1">Have a story to tell, a project in mind, or just want to talk cinema? I'd love to hear from you.</p>
+
+        <div class="contact-links reveal reveal-delay-2">
+          <a href="https://www.instagram.com/logexh_.x3?igsh=N2ppcm01YmxscmZl" class="contact-link" target="_blank" rel="noopener" data-hover>
+           Instagram <span class="tag">@logesh._x3</span><span class="arrow">→</span>
+          </a>
+          <a href=https://www.linkedin.com/in/logeshwaran-a-2330a2414?utm_source=share_via&utm_content=profile&utm_medium=member_android"" class="contact-link" target="_blank" rel="noopener" data-hover>
+            Linkedin<span class="tag">Logeshwaran A</span><span class="arrow">→</span>
+          </a>
+          <a href="mailto:skynetlogeshwaran@gmail.com" class="contact-link" data-hover>
+            Email <span class="tag">skynetlogeshwaran@gmail.com</span><span class="arrow">→</span>
+          </a>
+          <a href="https://wa.me/918248926823" class="contact-link" target="_blank" rel="noopener" data-hover>
+            WhatsApp <span class="tag">8248926823</span><span class="arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© 2026 Logeshwaran A — All Stories Reserved</span>
+      <a href="#home">Back to Top ↑</a>
+    </footer>
+
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var isFinePointer = window.matchMedia('(pointer: fine)').matches;
+  var frame = document.getElementById('frame');
+
+  /* ---------- LOADER ---------- */
+  var loader = document.getElementById('loader');
+  var bar = document.getElementById('loaderBar');
+  var pct = document.getElementById('loaderPct');
+  var progress = 0;
+
+  function tickLoader(){
+    progress += Math.random() * 14 + 6;
+    if(progress >= 100){
+      progress = 100;
+      bar.style.width = '100%';
+      pct.textContent = '100%';
+      setTimeout(function(){
+        loader.classList.add('is-done');
+        document.body.style.overflow = '';
+      }, 280);
+      return;
+    }
+    bar.style.width = progress + '%';
+    pct.textContent = Math.floor(progress) + '%';
+    setTimeout(tickLoader, reduceMotion ? 10 : (Math.random()*150 + 80));
+  }
+  tickLoader();
+
+  /* ---------- CUSTOM CURSOR ---------- */
+  if(isFinePointer && !reduceMotion){
+    var dot = document.getElementById('cursorDot');
+    var ring = document.getElementById('cursorRing');
+    var mx=0,my=0,rx=0,ry=0;
+    window.addEventListener('mousemove', function(e){
+      mx = e.clientX; my = e.clientY;
+      dot.style.transform = 'translate('+mx+'px,'+my+'px) translate(-50%,-50%)';
+    });
+    function loop(){
+      rx += (mx-rx)*0.16; ry += (my-ry)*0.16;
+      ring.style.transform = 'translate('+rx+'px,'+ry+'px) translate(-50%,-50%)';
+      requestAnimationFrame(loop);
+    }
+    loop();
+    document.querySelectorAll('[data-hover]').forEach(function(el){
+      el.addEventListener('mouseenter', function(){ ring.classList.add('is-active'); });
+      el.addEventListener('mouseleave', function(){ ring.classList.remove('is-active'); });
+    });
+  } else {
+    document.getElementById('cursorDot').style.display='none';
+    document.getElementById('cursorRing').style.display='none';
+  }
+
+  /* ---------- TIMECODE HUD ---------- */
+  var hudTime = document.getElementById('hudTime');
+  function pad(n){ return (n<10?'0':'')+n; }
+  function updateHud(){
+    var d = new Date();
+    var ff = Math.floor((d.getMilliseconds()/1000)*24);
+    hudTime.textContent = pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())+':'+pad(ff);
+    requestAnimationFrame(updateHud);
+  }
+  if(!reduceMotion){ updateHud(); } else {
+    hudTime.textContent = '--:--:--:--';
+  }
+
+  /* ---------- SCROLL REVEAL ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold:0.15 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('is-visible'); });
+  }
+
+  /* ---------- ACTIVE NAV TRACKING ---------- */
+  var sections = document.querySelectorAll('.section[id]');
+  var navLinks = document.querySelectorAll('.nav-link');
+  if('IntersectionObserver' in window){
+    var navIo = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(l){ l.classList.remove('is-active'); });
+          var active = document.querySelector('.nav-link[data-target="'+entry.target.id+'"]');
+          if(active) active.classList.add('is-active');
+        }
+      });
+    }, { threshold:0.5 });
+    sections.forEach(function(s){ navIo.observe(s); });
+  }
+
+  /* ---------- SMOOTH NAV CLICK ---------- */
+  navLinks.forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      var target = document.getElementById(link.getAttribute('data-target'));
+      if(target) target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+  });
+
+  /* ---------- KANJI PARALLAX ---------- */
+  if(!reduceMotion){
+    var kanjis = document.querySelectorAll('.kanji');
+    var ticking = false;
+    frame.addEventListener('scroll', function(){
+      if(!ticking){
+        requestAnimationFrame(function(){
+          var y = frame.scrollTop;
+          kanjis.forEach(function(k){
+            var speed = parseFloat(k.getAttribute('data-speed')) || 0.05;
+            k.style.transform = 'translateY(' + (y*speed) + 'px)';
+          });
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+  }
+
+  /* ---------- PROJECT CARD GLOW FOLLOW ---------- */
+  document.querySelectorAll('.project-card').forEach(function(card){
+    card.addEventListener('mousemove', function(e){
+      var r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
+
